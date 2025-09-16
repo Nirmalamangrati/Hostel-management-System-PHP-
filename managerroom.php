@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="addstudent.css">
+</head>
+<body>
+    <header class="headerNav p-1">
+        <div class="logo">
+        <a href="#">K&N HMS</a>
+        </div>
+        <nav>
+            <ul class="navul">
+                <li><a href="">HOSTEL MANAGEMENT SYSTEM</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="admin-pannel-main ">
+        <aside class="admin-pannel-aside">
+            <div class="admin-pannel-logo"><a href="#">ADMIN PANNEL</a></div>
+            <nav class="admin-pannel-navigation">
+
+                <ul>
+                    <li><a href="index.php">Dashboard</a></li>
+                    <li><a href="addStudent.php">Add Student</a></li>
+                    <li><a href="#">Manage Room</a></li>
+                    <li><a href="studentDetails.php">Student Details</a></li>
+                    <li><a href="payment.php">Payments</a></li>
+                    <li><a href="Refund.php">Refund</a></li>
+                    <li><a href="employeepayment.php"> Employee Payment</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <section class="admin-pannel-content">
+            <h1 class="heading">Manage Room</h1>
+
+            <section>
+                <form class="addStudentForm"> 
+                    <div class="form-label-input">
+                        <label for="addRoom">Room no </label>
+                        <input type="number">
+                    </div>
+                    
+                    <div class="form-label-input">
+                        <label for="seater">Seater    </label>
+                        <input type="number">
+                    </div>
+
+                    <div class="form-label-input">
+                        <label for="monthlyfees">Monthly Fees</label>
+                        <input type="number">
+                    </div>
+
+                    
+
+                    <div>
+                        <input type="submit" value="Submit">
+                    </div>
+
+                </form>
+            </section>
+            
+        </section>
+        
+    </main>
+    
+</body>
+</html>

@@ -1,0 +1,164 @@
+.addStudentForm{
+    display: flex;
+    padding: 10px;
+    
+    flex-direction: column;
+    & label{
+        font-size: 1.5rem;
+    }
+    & input{
+        border: 1 px solid gray;
+        padding: 10px 0;
+        /* width: calc(100% - 10px); */
+        font-size: 1.3rem;
+        
+        box-sizing: border-box;
+    }
+   
+}
+.form-label-input {
+    display: flex;
+    flex-direction: column; 
+    /* background-color: red; */
+    width: 40%;
+    margin-bottom: 20px;
+  
+}
+
+input[type="submit"] {
+   
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.newemployeeForm{
+    display: flex;
+    padding: 10px;
+    
+    flex-direction: column;
+    & label{
+        font-size: 1.5rem;
+    }
+    & input{
+        border: 1 px solid gray;
+        padding: 10px 0;
+        /* width: calc(100% - 10px); */
+        font-size: 1.3rem;
+        
+        box-sizing: border-box;
+    }
+   
+}
+.form-label-input {
+    display: flex;
+    flex-direction: column; 
+    /* background-color: red; */
+    width: 40%;
+    margin-bottom: 20px;
+  
+}
+select{
+    width:100%;
+    height:100%;
+    margin:10px;
+    font-size: 1.3rem;
+}
+select:focus{
+    min-width:150px;
+    width:auto;
+}
+input[type="submit"] {
+   
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+.employeepaymentForm{
+    display: flex;
+    padding: 10px;
+    
+    flex-direction: column;
+    & label{
+        font-size: 1.5rem;
+    }
+    & input{
+        border: 1 px solid gray;
+        padding: 10px 0;
+        /* width: calc(100% - 10px); */
+        font-size: 1.3rem;
+        
+        box-sizing: border-box;
+    }
+   
+}
+.form-label-input {
+    display: flex;
+    flex-direction: column; 
+    /* background-color: red; */
+    width: 40%;
+    margin-bottom: 20px;
+  
+}
+select{
+    width:100%;
+    height:100%;
+    margin:10px;
+    font-size: 1.3rem;
+}
+select:focus{
+    min-width:150px;
+    width:auto;
+}
+input[type="submit"] {
+   
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.paymentForm{
+    display: flex;
+    padding: 10px;
+    
+    flex-direction: column;
+    & label{
+        font-size: 1.5rem;
+    }
+    & input{
+        border: 1 px solid gray;
+        padding: 10px 0;
+        /* width: calc(100% - 10px); */
+        font-size: 1.3rem;
+        
+        box-sizing: border-box;
+    }
+   
+}
+.form-label-input {
+    display: flex;
+    flex-direction: column; 
+    /* background-color: red; */
+    width: 40%;
+    margin-bottom: 20px;
+  
+}
+
+input[type="submit"] {
+   
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+
+
+
